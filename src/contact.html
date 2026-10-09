@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="{{language}}">
+<head>
+  <!-- @include:head -->
+</head>
+<body data-page="{{pageId}}">
+  <!-- @include:header -->
+
+  <main id="main">
+
+    <section class="page-head">
+      <div class="shell">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Contact</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">Get in touch</p>
+        <h1 class="page-head__title">Talk to us</h1>
+        <p class="page-head__lede">
+          WhatsApp is quickest &mdash; it goes straight to the kitchen and we
+          usually reply within the hour during opening times.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================== Contact grid ========================== -->
+    <section class="section section--tight">
+      <div class="shell contact-grid">
+
+        <div class="contact-card">
+          <h2 class="contact-card__title">WhatsApp</h2>
+          <p>Orders, questions, or just checking what is fresh today.</p>
+          <a class="btn" href="{{whatsappGeneral}}" target="_blank" rel="noopener">
+            Open WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <h2 class="contact-card__title">Phone &amp; email</h2>
+          <ul class="contact-card__list">
+            <li><a href="tel:{{phoneHref}}">{{phoneDisplay}}</a></li>
+            <li><a href="mailto:{{email}}">{{email}}</a></li>
+          </ul>
+          <dl class="hours">
+            {{hoursRows}}
+          </dl>
+        </div>
+
+        <div class="contact-card">
+          <h2 class="contact-card__title">Where we are</h2>
+          <address class="contact-card__address">
+            {{addressStreet}}<br>
+            {{addressLocality}}<br>
+            {{addressRegion}} {{addressPostcode}}
+          </address>
+          <p class="contact-card__note">
+            This is a production kitchen rather than a shop counter, so please
+            message before coming over.
+          </p>
+          <a class="link-arrow" href="{{mapsUrl}}" target="_blank" rel="noopener">
+            Open in Google Maps &rarr;
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================== Wholesale ========================== -->
+    <section class="section section--alt" id="wholesale" aria-labelledby="wholesale-title">
+      <div class="shell shell--narrow">
+        <header class="section__head">
+          <p class="eyebrow">Trade</p>
+          <h2 class="section__title" id="wholesale-title">Wholesale &amp; event enquiries</h2>
+          <p class="section__lede">
+            Supplying a shop, catering an event, or feeding an office? Tell us
+            roughly what you need and we will come back with trade pricing and a
+            realistic lead time.
+          </p>
+        </header>
+
+        <!--
+          Like the basket, this form composes a WhatsApp message rather than
+          posting to a server. The site is static, so there is no backend to
+          receive a POST — and a wholesale enquiry wants a conversation anyway.
+        -->
+        <form class="enquiry-form" data-enquiry-form novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="en-name">Your name</label>
+              <input type="text" id="en-name" name="name" autocomplete="name" required>
+              <p class="field__error" data-error-for="name">Please tell us your name.</p>
+            </div>
+            <div class="field">
+              <label for="en-business">Business <span class="field__optional">(optional)</span></label>
+              <input type="text" id="en-business" name="business" autocomplete="organization">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="en-contact">Phone or email</label>
+              <input type="text" id="en-contact" name="contact" required>
+              <p class="field__error" data-error-for="contact">
+                We need some way to reply to you.
+              </p>
+            </div>
+            <div class="field">
+              <label for="en-when">When do you need it? <span class="field__optional">(optional)</span></label>
+              <input type="text" id="en-when" name="when" placeholder="A date, or &ldquo;ongoing&rdquo;">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="en-details">What do you need?</label>
+            <textarea id="en-details" name="details" rows="5" required
+                      placeholder="Rough quantities, which products, how often, and anything else useful."></textarea>
+            <p class="field__error" data-error-for="details">
+              Please tell us a little about what you need.
+            </p>
+          </div>
+
+          <p class="checkout-form__error" data-form-error hidden role="alert"></p>
+
+          <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+          <p class="checkout-form__smallprint">
+            This opens WhatsApp with your enquiry written out. You press send.
+          </p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- @include:footer -->
+</body>
+</html>

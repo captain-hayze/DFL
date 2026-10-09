@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Jitos Suya Spice",
+    "slug": "jitos-suya-spice",
+    "description": "Best Suya Spice from Northern Nigeria",
+    "image": "https://drive.google.com/thumbnail?id=14s--Ufqy9tRk5nRhPjSCBfSYZJJCTSyA&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "5",
+      "pence": 500,
+      "display": "£5",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/jitos-suya-spice.png"
+  },
+  {
+    "name": "Jitos Peppersoup Spice",
+    "slug": "jitos-peppersoup-spice",
+    "description": "Pepper soup Spice with organic ingredients",
+    "image": "https://drive.google.com/thumbnail?id=1dtfEFw0-vlFqSequtKbygeYq3oA96ite&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "7",
+      "pence": 700,
+      "display": "£7",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/jitos-peppersoup-spice.png"
+  },
+  {
+    "name": "2 in 1 Chickenpie",
+    "slug": "2-in-1-chickenpie",
+    "description": "Best chickenpie with clean ingredients",
+    "image": "https://drive.google.com/thumbnail?id=19bIAY3-pYyxX3Cch1kBJCpduhMFcjdRH&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "6",
+      "pence": 600,
+      "display": "£6",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/2-in-1-chickenpie.png"
+  },
+  {
+    "name": "2 in 1 Meatpie",
+    "slug": "2-in-1-meatpie",
+    "description": "Meatpie for consumption",
+    "image": "https://drive.google.com/thumbnail?id=1UaDVxF-_yUKG15EGjC2JDahGXc-udq5Z&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "6",
+      "pence": 600,
+      "display": "£6",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/2-in-1-meatpie.png"
+  },
+  {
+    "name": "5 in 1 Chickenpie",
+    "slug": "5-in-1-chickenpie",
+    "description": "Chickenie size ideal for family consunption",
+    "image": "https://drive.google.com/thumbnail?id=1YtvAMNbZM_jmdX_Yy9hl2PAAlHJXrmJJ&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "7",
+      "pence": 700,
+      "display": "£7",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/5-in-1-chickenpie.png"
+  },
+  {
+    "name": "5 in 1 Meatpie",
+    "slug": "5-in-1-meatpie",
+    "description": "Meatpie size ideal for family consunption",
+    "image": "https://drive.google.com/thumbnail?id=14U8Z4fuTnDlPXgwrXuZCXgqNnNJ-Iwbs&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "4",
+      "pence": 400,
+      "display": "£4",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/5-in-1-meatpie.png"
+  }
+]

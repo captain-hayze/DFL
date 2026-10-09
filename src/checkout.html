@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="{{language}}">
+<head>
+  <!-- @include:head -->
+</head>
+<body data-page="{{pageId}}">
+  <!-- @include:header -->
+
+  <main id="main">
+
+    <section class="page-head page-head--tight">
+      <div class="shell">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li><a href="/menu">Menu</a></li>
+            <li aria-current="page">Checkout</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">Almost there</p>
+        <h1 class="page-head__title">Check your order</h1>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="shell">
+
+        <!--
+          Three mutually exclusive states, toggled by app.js:
+          empty basket, the order form, and the post-handoff confirmation.
+          All three ship in the HTML so there is no layout shift on load.
+        -->
+
+        <!-- ---------------------------- Empty ---------------------------- -->
+        <div class="checkout-empty" data-checkout-empty hidden>
+          <h2>Your basket is empty</h2>
+          <p>Nothing to send us yet. Have a look at what we are making.</p>
+          <a class="btn" href="/menu">Go to the menu</a>
+        </div>
+
+        <!-- ------------------------ No JavaScript ------------------------ -->
+        <noscript>
+          <div class="checkout-empty">
+            <h2>The basket needs JavaScript</h2>
+            <p>
+              Your browser has JavaScript turned off, so the basket cannot work.
+              You can still order &mdash; message us with what you would like and
+              we will sort it out between us.
+            </p>
+            <a class="btn" href="{{whatsappOrder}}" target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+        </noscript>
+
+        <!-- --------------------------- The form -------------------------- -->
+        <div class="checkout-grid" data-checkout-main hidden>
+
+          <!-- Order summary. Quantities stay editable right up to sending. -->
+          <aside class="checkout-summary" aria-labelledby="summary-title">
+            <h2 class="checkout-summary__title" id="summary-title">Your order</h2>
+
+            <div class="checkout-notice" data-checkout-notice hidden role="status"></div>
+
+            <ul class="order-lines" data-order-lines></ul>
+
+            <div class="order-subtotal">
+              <span>Subtotal</span>
+              <span data-order-subtotal>&pound;0</span>
+            </div>
+
+            <p class="checkout-summary__delivery">
+              <strong>Delivery is not included.</strong> It depends on where you are
+              and how much you have ordered, so we confirm the cost with you on
+              WhatsApp before you pay anything.
+            </p>
+
+            <a class="link-arrow" href="/menu">&larr; Add something else</a>
+          </aside>
+
+          <!-- Delivery details -->
+          <form class="checkout-form" data-checkout-form novalidate>
+            <h2>Where is it going?</h2>
+
+            <div class="field">
+              <label for="co-name">Your name</label>
+              <input type="text" id="co-name" name="name" autocomplete="name" required>
+              <p class="field__error" data-error-for="name">Please tell us your name.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="co-phone">Phone number</label>
+                <input type="tel" id="co-phone" name="phone" autocomplete="tel"
+                       inputmode="tel" required>
+                <p class="field__error" data-error-for="phone">
+                  Please give us a phone number we can reach you on.
+                </p>
+              </div>
+
+              <div class="field">
+                <label for="co-email">Email <span class="field__optional">(optional)</span></label>
+                <input type="email" id="co-email" name="email" autocomplete="email">
+                <p class="field__error" data-error-for="email">
+                  That email address does not look right.
+                </p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="co-address1">Address</label>
+              <input type="text" id="co-address1" name="address1"
+                     autocomplete="address-line1" placeholder="House number and street" required>
+              <p class="field__error" data-error-for="address1">Please give us a street address.</p>
+            </div>
+
+            <div class="field">
+              <label for="co-address2" class="visually-hidden">Address line two</label>
+              <input type="text" id="co-address2" name="address2"
+                     autocomplete="address-line2" placeholder="Flat, building, or area (optional)">
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="co-city">Town or city</label>
+                <input type="text" id="co-city" name="city"
+                       autocomplete="address-level2" required>
+                <p class="field__error" data-error-for="city">Please give us a town or city.</p>
+              </div>
+
+              <div class="field">
+                <label for="co-postcode">Postcode</label>
+                <input type="text" id="co-postcode" name="postcode"
+                       autocomplete="postal-code" autocapitalize="characters" required>
+                <p class="field__error" data-error-for="postcode">
+                  That does not look like a UK postcode.
+                </p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="co-date">
+                Preferred delivery date <span class="field__optional">(optional)</span>
+              </label>
+              <input type="date" id="co-date" name="date">
+              <p class="field__hint">
+                We will do our best, and tell you straight away if it is not possible.
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="co-note">
+                Anything else we should know? <span class="field__optional">(optional)</span>
+              </label>
+              <textarea id="co-note" name="note" rows="4"
+                        placeholder="Allergies, buzzer codes, leave-with-a-neighbour, a date you need it by&hellip;"></textarea>
+            </div>
+
+            <p class="checkout-form__error" data-form-error hidden role="alert"></p>
+
+            <button class="btn checkout-form__submit" type="submit">
+              Send order on WhatsApp
+            </button>
+
+            <p class="checkout-form__smallprint">
+              This opens WhatsApp with your order already written out &mdash; you just
+              press send. Nothing is charged here; we confirm the delivery cost and
+              payment with you first.
+            </p>
+          </form>
+        </div>
+
+        <!-- ------------------------ Sent confirmation ------------------------ -->
+        <div class="checkout-sent" data-checkout-sent hidden>
+          <p class="eyebrow">Order ready</p>
+          <h2>Your order reference is <span data-sent-reference></span></h2>
+          <p>
+            WhatsApp should have opened with your order written out. Press send and
+            we will come straight back to you with the delivery cost and how to pay.
+          </p>
+
+          <div class="checkout-sent__actions">
+            <a class="btn" data-sent-link href="#" target="_blank" rel="noopener">
+              Open WhatsApp again
+            </a>
+            <button class="btn btn--ghost" type="button" data-copy-order>
+              Copy the order text
+            </button>
+          </div>
+
+          <p class="checkout-sent__fallback">
+            If WhatsApp did not open &mdash; some desktop browsers block it &mdash;
+            copy the text above and send it to
+            <a href="tel:{{phoneHref}}">{{phoneDisplay}}</a> yourself, or
+            <a href="mailto:{{email}}">email it to us</a>.
+          </p>
+
+          <details class="checkout-sent__preview">
+            <summary>See exactly what was sent</summary>
+            <pre data-sent-message></pre>
+          </details>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- @include:footer -->
+</body>
+</html>

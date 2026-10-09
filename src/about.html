@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="{{language}}">
+<head>
+  <!-- @include:head -->
+</head>
+<body data-page="{{pageId}}">
+  <!-- @include:header -->
+
+  <main id="main">
+
+    <section class="page-head">
+      <div class="shell">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">About</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">About us</p>
+        <h1 class="page-head__title">A small kitchen in Lancashire</h1>
+        <p class="page-head__lede">
+          We make West African food for people who grew up on it and people who
+          have never tried it. Same recipes for both.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================== Hygiene =========================== -->
+    <section class="section section--tight">
+      <div class="shell">
+        <div class="hygiene-panel">
+          <div class="hygiene-badge">
+            <span class="hygiene-badge__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="hygiene-badge__text">
+              Rated <strong>{{hygieneRating}} out of 5</strong> for food hygiene
+            </span>
+          </div>
+          <div class="hygiene-panel__copy">
+            <h2>What the rating actually means</h2>
+            <p>
+              Five is the top rating in the {{hygieneScheme}}. It is not a badge we
+              bought or awarded ourselves &mdash; an environmental health officer
+              turned up, inspected the premises, and judged three things: how
+              hygienically the food is handled, the physical condition of the
+              building, and how well we manage and record food safety.
+            </p>
+            <p>
+              For a business selling food online that you cannot see being made,
+              that independent check matters more than anything we could write
+              about ourselves. It is a matter of public record and you are welcome
+              to look it up.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ Story ============================ -->
+    <section class="section" aria-labelledby="story-title">
+      <div class="shell shell--narrow">
+        <h2 class="section__title" id="story-title">How this started</h2>
+        <p class="prose">
+          Like most food businesses, this one started by accident. Cooking for
+          family turned into cooking for friends, which turned into people we had
+          never met messaging to ask whether we could do a tray for a christening.
+          At some point it stopped being a favour and became a kitchen.
+        </p>
+        <p class="prose">
+          The recipes have not changed much along the way. The suya spice is the
+          one we grew up with &mdash; groundnut-heavy, properly hot, the kind that
+          stains your fingers. The pies are the ones sold on every street corner
+          back home, which is to say generous with the filling and not shy with
+          the seasoning.
+        </p>
+        <p class="prose">
+          What has changed is the paperwork. Registered premises, allergen
+          records, traceability on every ingredient, and the hygiene inspection
+          above. Less romantic than the cooking, but it is the part that lets us
+          sell to you honestly.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================== What we do ========================== -->
+    <section class="section section--alt" aria-labelledby="services-title">
+      <div class="shell">
+        <header class="section__head">
+          <p class="eyebrow">What we make</p>
+          <h2 class="section__title" id="services-title">Three things, done properly</h2>
+        </header>
+        <div class="services">
+          {{servicesFull}}
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FAQs ============================= -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="shell shell--narrow">
+        <header class="section__head">
+          <p class="eyebrow">Questions</p>
+          <h2 class="section__title" id="faq-title">Things people ask us</h2>
+        </header>
+        {{faqList}}
+      </div>
+    </section>
+
+    <!-- ============================= CTA ============================= -->
+    <section class="section cta">
+      <div class="shell cta__inner">
+        <h2 class="cta__title">Hungry yet?</h2>
+        <p class="cta__lede">
+          The menu is short on purpose. Everything on it is something we would
+          happily eat ourselves.
+        </p>
+        <div class="cta__actions">
+          <a class="btn" href="/menu">See the menu</a>
+          <a class="btn btn--ghost" href="/contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- @include:footer -->
+</body>
+</html>

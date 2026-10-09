@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="{{language}}">
+<head>
+  <!-- @include:head -->
+</head>
+<body data-page="{{pageId}}">
+  <!-- @include:header -->
+
+  <main id="main">
+
+    <section class="page-head">
+      <div class="shell">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Menu</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">The menu</p>
+        <h1 class="page-head__title">Everything we are making right now</h1>
+        <p class="page-head__lede">
+          Set the quantity, add it to your basket, and check out when you are done.
+          Your basket stays put if you wander off and come back later. Delivery is
+          quoted separately once we know where it is going.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="menu-title">
+      <div class="shell">
+        <h2 class="visually-hidden" id="menu-title">Browse the menu</h2>
+
+        <div class="controls">
+          <div class="controls__search">
+            <label class="visually-hidden" for="product-search">Search the menu</label>
+            <input type="search" id="product-search" data-product-search
+                   placeholder="Search for pies, spice, anything"
+                   autocomplete="off" spellcheck="false">
+          </div>
+
+          <!--
+            Filter chips only render when the sheet has a Category column.
+            Until then this container stays empty and the shop relies on search.
+          -->
+          <div class="controls__filters" role="group" aria-label="Filter by category">
+            {{categoryFilters}}
+          </div>
+        </div>
+
+        <p class="controls__count" data-product-count role="status">
+          Showing {{productCount}} of {{productCount}} items
+        </p>
+
+        <div class="menu-grid" data-product-grid>
+          {{productGrid}}
+        </div>
+
+        <p class="grid-empty" data-grid-empty hidden>
+          Nothing matches that search. Try another word, or
+          <a href="{{whatsappGeneral}}" target="_blank" rel="noopener">just ask us</a> &mdash;
+          we often have things that have not made it onto the list yet.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="bulk-title">
+      <div class="shell shell--narrow">
+        <header class="section__head">
+          <p class="eyebrow">Larger orders</p>
+          <h2 class="section__title" id="bulk-title">Need more than the basket allows?</h2>
+        </header>
+        <p class="prose">
+          The basket caps each line at 99 for a reason &mdash; past that we would
+          rather talk to you. We do regular wholesale runs for shops and caterers,
+          and one-off batches for weddings, naming ceremonies and office catering.
+          Tell us rough numbers and a date and we will come back with trade pricing.
+        </p>
+        <div class="cta__actions">
+          <a class="btn" href="/contact#wholesale">Send a wholesale enquiry</a>
+          <a class="btn btn--ghost" href="{{whatsappWholesale}}" target="_blank" rel="noopener">
+            Ask on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- @include:footer -->
+</body>
+</html>

@@ -1,0 +1,42 @@
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="shell site-header__inner">
+    <a class="wordmark" href="/" aria-label="{{siteFullName}} home">
+      <img class="wordmark__logo" src="/assets/img/logo.png" alt=""
+           width="160" height="132" decoding="async">
+      <span class="visually-hidden">{{siteFullName}}</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" data-nav="index" href="/">Home</a></li>
+        <li><a class="nav__link" data-nav="menu" href="/menu">Menu</a></li>
+        <li><a class="nav__link" data-nav="about" href="/about">About</a></li>
+        <li><a class="nav__link" data-nav="contact" href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <!--
+        The basket button is a link to /checkout, upgraded to a drawer toggle by
+        JavaScript. Without JS it still takes you somewhere useful rather than
+        being a dead control.
+      -->
+      <a class="basket-btn" href="/checkout" data-cart-toggle
+         aria-label="Open basket" title="Basket">
+        <svg class="basket-btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6 7h12l-1 12H7L6 7Zm3 0a3 3 0 0 1 6 0"/>
+        </svg>
+        <span class="basket-btn__badge" data-cart-count hidden>0</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle
+              aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>

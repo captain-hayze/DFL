@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="{{language}}">
+<head>
+  <!-- @include:head -->
+</head>
+<body data-page="{{pageId}}">
+  <!-- @include:header -->
+
+  <main id="main">
+
+    <!-- ============================= Hero ============================= -->
+    <section class="hero">
+      <div class="shell hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">Houghton, Lancashire</p>
+          <h1 class="hero__title">
+            The<br>
+            <em>taste</em> makes the difference.
+          </h1>
+          <p class="hero__lede">
+            Meat pies, chicken pies and West African spice blends, made here in
+            Lancashire in small batches. No factory line, no twelve-month shelf
+            life &mdash; just proper filling, proper pastry, and spice that still
+            smells of something when it reaches you.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="/menu">See the menu</a>
+            <a class="btn btn--ghost" href="{{whatsappOrder}}" target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+          </div>
+          <p class="hero__from">Pies and spice from {{priceFrom}} &middot; Delivery across the UK</p>
+        </div>
+
+        <div class="hero__media">
+          <img class="hero__img" src="/assets/img/hero.jpg"
+               alt="A tray of freshly baked Defeast meat pies"
+               width="760" height="900" decoding="async" fetchpriority="high"
+               onerror="this.closest('.hero__media').dataset.fallback='true';this.remove();">
+          <div class="hero__stamp" aria-hidden="true">
+            <span class="hero__stamp-num">{{hygieneRating}}</span>
+            <span class="hero__stamp-label">star hygiene rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== Trust strip ========================== -->
+    <section class="strip" aria-label="Why order from us">
+      <div class="shell strip__inner">
+        <p class="strip__item"><strong>{{hygieneRating}}-star</strong> food hygiene rating</p>
+        <p class="strip__item"><strong>Baked to order</strong>, not bought in</p>
+        <p class="strip__item"><strong>UK-wide</strong> delivery</p>
+        <p class="strip__item"><strong>Wholesale</strong> and event batches</p>
+      </div>
+    </section>
+
+    <!-- ========================= Featured menu ========================= -->
+    <section class="section" aria-labelledby="featured-title">
+      <div class="shell">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="eyebrow">A taste of it</p>
+            <h2 class="section__title" id="featured-title">What people keep coming back for</h2>
+          </div>
+          <a class="link-arrow" href="/menu">See the full menu &rarr;</a>
+        </header>
+
+        <div class="menu-grid">
+          {{productGridHome}}
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ Story ============================= -->
+    <section class="section section--alt" aria-labelledby="story-title">
+      <div class="shell story">
+        <div class="story__copy">
+          <p class="eyebrow">Who is behind it</p>
+          <h2 class="section__title" id="story-title">We started because we missed the taste of home.</h2>
+          <p>
+            Defeast began the way most food businesses actually begin &mdash; cooking
+            far too much for family, then for friends, then for friends of friends
+            who kept asking. What started as weekend batches for people around
+            Preston turned into a proper registered kitchen.
+          </p>
+          <p>
+            We still make everything in small runs. That is partly taste and partly
+            honesty: you cannot scale a meat pie to a hundred thousand units and
+            expect it to taste like someone made it for you. So we have not tried.
+          </p>
+          <a class="link-arrow" href="/about">More about how we work &rarr;</a>
+        </div>
+        <blockquote class="pull-quote">
+          <p>&ldquo;You cannot scale a meat pie to a hundred thousand units and
+            expect it to taste like someone made it for you.&rdquo;</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ========================== How it works ========================= -->
+    <section class="section" aria-labelledby="steps-title">
+      <div class="shell shell--narrow">
+        <header class="section__head">
+          <p class="eyebrow">Ordering</p>
+          <h2 class="section__title" id="steps-title">Three steps, no account to create</h2>
+          <p class="section__lede">
+            We deliberately have not built a card checkout. Nearly every order needs
+            a quick word about delivery anyway, so the basket hands straight over to
+            WhatsApp and you talk to the person who baked it.
+          </p>
+        </header>
+
+        <ol class="steps-list">
+          {{stepsList}}
+        </ol>
+
+        <a class="btn" href="/menu">Start your order</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- @include:footer -->
+</body>
+</html>
