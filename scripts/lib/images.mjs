@@ -158,6 +158,15 @@ async function optimise(dir, filename) {
 }
 
 /**
+ * Log suffix describing a format change, e.g. ", png → jpg".
+ * Empty when optimisation kept the original format.
+ */
+function extNote(originalExt, filename) {
+  const finalExt = path.extname(filename);
+  return originalExt === finalExt ? '' : `, ${originalExt.slice(1)} → ${finalExt.slice(1)}`;
+}
+
+/**
  * Ensure every product has a locally cached image, and annotate it with the
  * public path to that copy.
  *
@@ -231,8 +240,7 @@ export async function cacheProductImages(products, { dir, publicPath, refresh = 
     log(
       optimised === null
         ? `cached image for "${product.slug}" (${before} KB)`
-        : `cached image for "${product.slug}" (${before} KB → ${(optimised.size / 1024).toFixed(0)} KB${ext_note(result.ext, filename)})`
-    );
+        : `cached image for "${product.slug}" (${before} KB → ${(optimised.size / 1024).toFixed(0)} KB${extNote(result.ext, filename)})`    );
   }
 
   // Sweep images belonging to products that have left the sheet, so the cache

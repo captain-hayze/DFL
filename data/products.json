@@ -1,5 +1,257 @@
 [
   {
+    "name": "4 LITRES FRIED RICE",
+    "slug": "4-litres-fried-rice",
+    "description": "Delicious Nigerian-style fried rice prepared with colourful mixed vegetables and aromatic seasonings. A flavourful favourite for family meals, parties and celebrations.",
+    "image": "https://drive.google.com/thumbnail?id=1UUYH_JS9Em_oi23PTbZtF8dZWng3vvkk&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "35.00",
+      "pence": 3500,
+      "display": "£35",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/4-litres-fried-rice.jpg"
+  },
+  {
+    "name": "2 LITRES FRIED RICE",
+    "slug": "2-litres-fried-rice",
+    "description": "Delicious Nigerian-style fried rice prepared with colourful mixed vegetables and aromatic seasonings. A flavourful favourite for family meals, parties and celebrations.",
+    "image": "https://drive.google.com/thumbnail?id=1v6LNNNJuDLOyirjgTaTmjNIg-2cyi9l4&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "18.00",
+      "pence": 1800,
+      "display": "£18",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/2-litres-fried-rice.jpg"
+  },
+  {
+    "name": "SPRING ROLL",
+    "slug": "spring-roll",
+    "description": "Spring Roll\n\nDeliciously crispy spring rolls with a tasty savoury filling, wrapped in a light golden pastry. Perfect for parties, celebrations or a quick snack.",
+    "image": "https://drive.google.com/thumbnail?id=1t0JrUQVdwI-bt5aSbFwKilysOPC4YJsU&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "0.99",
+      "pence": 99,
+      "display": "£0.99",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/spring-roll.jpg"
+  },
+  {
+    "name": "LARGE SIZE NIGERIAN MEATPIE",
+    "slug": "large-size-nigerian-meatpie",
+    "description": "Nigerian Meat Pie \nGolden, buttery pastry filled with a delicious, well-seasoned savoury meat filling. Perfect for lunch, snacking, parties and family gatherings",
+    "image": "https://drive.google.com/thumbnail?id=1D6aUTfQ6fdHTi7cQMS2CaQU1GZh9cILJ&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "3.00",
+      "pence": 300,
+      "display": "£3",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/large-size-nigerian-meatpie.jpg"
+  },
+  {
+    "name": "MEDIUM SIZE NIGERIAN MEAT PIE",
+    "slug": "medium-size-nigerian-meat-pie",
+    "description": "Nigerian Meat Pie (medium size)\nGolden, buttery pastry filled with a delicious, well-seasoned savoury meat filling. Perfect for lunch, snacking, parties and family gatherings",
+    "image": "https://drive.google.com/thumbnail?id=10-eETJ16BErMvYZW-iDoCmbsEVg9yOq0&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "2.00",
+      "pence": 200,
+      "display": "£2",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/medium-size-nigerian-meat-pie.jpg"
+  },
+  {
+    "name": "GOODIE BOX",
+    "slug": "goodie-box",
+    "description": "Our Goodie Box is packed with nine golden puff-puff, three crispy spring rolls, three samosas, two medium Nigerian meat pies with a hearty filling, and your choice of either one stick of peppered gizzard or a chicken drumstick. \n\nPerfect for gifting, celebrations or enjoying with family and friends.",
+    "image": "https://drive.google.com/thumbnail?id=1gc8A7ydRiM_1yNYqoQjnja7R6eDOaHYR&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "14.94",
+      "pence": 1494,
+      "display": "£14.94",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/goodie-box.jpg"
+  },
+  {
+    "name": "SWEET MOUTH BOX",
+    "slug": "sweet-mouth-box",
+    "description": "A delicious selection of your favourite Nigerian small chops, freshly prepared and beautifully packaged.\n\nYour box includes:\n• 2 Samosas\n• 1 Meat Pie\n• 2 Spring Rolls\n• 3 Puff-Puff\n•  A choice of juicy chicken drumstick or Stick Peppered gizzard \n\nPerfect for treating yourself or someone special!",
+    "image": "https://drive.google.com/thumbnail?id=1YAtfjfwhcs5PKNQc1O3J-xbAdS-yW8Z_&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "9.96",
+      "pence": 996,
+      "display": "£9.96",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/sweet-mouth-box.jpg"
+  },
+  {
+    "name": "4LITRES SMOKY NIGERIAN JOLLOF",
+    "slug": "4litres-smoky-nigerian-jollof",
+    "description": "Smoky Nigerian party jollof rice, freshly prepared with tomatoes and peppers. Deep red and fragrant, full of flavour and made to share.",
+    "image": "https://drive.google.com/thumbnail?id=14QsikVdsXJg2TL4tjZ9qf3be9jGgesfI&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "35.00",
+      "pence": 3500,
+      "display": "£35",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/4litres-smoky-nigerian-jollof.jpg"
+  },
+  {
+    "name": "2LITRES SMOKY NIGERIAN JOLLOF",
+    "slug": "2litres-smoky-nigerian-jollof",
+    "description": "Smoky Nigerian party jollof rice, freshly prepared with tomatoes and peppers. Deep red and fragrant, full of flavour and made to share.\n\n\nFreshly prepared for your order.",
+    "image": "https://drive.google.com/thumbnail?id=1a6P0OMP8bgqo4Z6SNfrKDDCLEafqkcK8&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "18.00",
+      "pence": 1800,
+      "display": "£18",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/2litres-smoky-nigerian-jollof.jpg"
+  },
+  {
+    "name": "JUICY CHICKEN DRUMSTICK",
+    "slug": "juicy-chicken-drumstick",
+    "description": "Juicy, tender chicken drumsticks, seasoned with delicious spices and cooked to golden perfection. Perfect as a snack, party treat or accompaniment to your favourite meal.",
+    "image": "https://drive.google.com/thumbnail?id=1GN1XKem-iPUno2Bhs2E5dcHLNAdBP613&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "1.50",
+      "pence": 150,
+      "display": "£1.50",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/juicy-chicken-drumstick.jpg"
+  },
+  {
+    "name": "EGG ROLL",
+    "slug": "egg-roll",
+    "description": "A classic Nigerian favourite! A whole boiled egg wrapped in soft, golden fried dough. Delicious, satisfying and perfect for breakfast, snacking or any time of the day.",
+    "image": "https://drive.google.com/thumbnail?id=17UpLpoZG_Od0Em5zF4wg5dkkmEFEKTny&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "2.00",
+      "pence": 200,
+      "display": "£2",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/egg-roll.webp"
+  },
+  {
+    "name": "SAMOSA",
+    "slug": "samosa",
+    "description": "Golden, crispy triangular pastries filled with a delicious savoury mixture. Perfect for snacking, parties and special occasions. Freshly prepared with care.",
+    "image": "https://drive.google.com/thumbnail?id=1jaZ73PgH3l0m7I-Fo9hWF69-wjT1RArK&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "0.99",
+      "pence": 99,
+      "display": "£0.99",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/samosa.jpg"
+  },
+  {
+    "name": "PUFFPUFF",
+    "slug": "puffpuff",
+    "description": "Soft, fluffy and golden Nigerian puff-puff! Lightly sweet, delicious and perfect for sharing. A classic African favourite for any occasion.",
+    "image": "https://drive.google.com/thumbnail?id=1zsbsIDSZ9i88m2d0ze5eaWE-9C4dDA_H&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "0.50",
+      "pence": 50,
+      "display": "£0.50",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/puffpuff.jpg"
+  },
+  {
+    "name": "PARTY BOX",
+    "slug": "party-box",
+    "description": "Make your celebrations extra special with THE FEAST Party Pack!\n\nIncludes:\n• 20 Meat Pies\n• 15 Samosas\n• 15 Spring Rolls\n\nPerfect for birthdays, meetings, family gatherings and special occasions.\n\nOrder Frozen or Freshly Baked",
+    "image": "https://drive.google.com/thumbnail?id=177HcuNHx9yRhYtJ-rHUunmGkGjNbcGJ2&sz=w1000",
+    "category": "",
+    "categories": [],
+    "availability": "",
+    "sku": "",
+    "size": "",
+    "price": {
+      "raw": "67.70",
+      "pence": 6770,
+      "display": "£67.70",
+      "onRequest": false
+    },
+    "localImage": "/assets/img/products/party-box.jpg"
+  },
+  {
     "name": "Jitos Suya Spice",
     "slug": "jitos-suya-spice",
     "description": "Best Suya Spice from Northern Nigeria",
@@ -10,7 +262,7 @@
     "sku": "",
     "size": "",
     "price": {
-      "raw": "5",
+      "raw": "5.00",
       "pence": 500,
       "display": "£5",
       "onRequest": false
@@ -28,7 +280,7 @@
     "sku": "",
     "size": "",
     "price": {
-      "raw": "7",
+      "raw": "7.00",
       "pence": 700,
       "display": "£7",
       "onRequest": false
@@ -36,22 +288,22 @@
     "localImage": "/assets/img/products/jitos-peppersoup-spice.png"
   },
   {
-    "name": "2 in 1 Chickenpie",
-    "slug": "2-in-1-chickenpie",
-    "description": "Best chickenpie with clean ingredients",
-    "image": "https://drive.google.com/thumbnail?id=19bIAY3-pYyxX3Cch1kBJCpduhMFcjdRH&sz=w1000",
+    "name": "A BOX OF 10 NIGERIAN MEAT PIE",
+    "slug": "a-box-of-10-nigerian-meat-pie",
+    "description": "Golden, buttery pastry filled with a delicious, well-seasoned savoury meat filling. Perfect for lunch, snacking, parties and family gatherings.",
+    "image": "https://drive.google.com/thumbnail?id=1o8AtTSiZ72Z_8DkIyTJYim1mYCdiUPg6&sz=w1000",
     "category": "",
     "categories": [],
     "availability": "",
     "sku": "",
     "size": "",
     "price": {
-      "raw": "6",
-      "pence": 600,
-      "display": "£6",
+      "raw": "28.00",
+      "pence": 2800,
+      "display": "£28",
       "onRequest": false
     },
-    "localImage": "/assets/img/products/2-in-1-chickenpie.png"
+    "localImage": "/assets/img/products/a-box-of-10-nigerian-meat-pie.jpg"
   },
   {
     "name": "2 in 1 Meatpie",
@@ -64,9 +316,9 @@
     "sku": "",
     "size": "",
     "price": {
-      "raw": "6",
-      "pence": 600,
-      "display": "£6",
+      "raw": "5.90",
+      "pence": 590,
+      "display": "£5.90",
       "onRequest": false
     },
     "localImage": "/assets/img/products/2-in-1-meatpie.png"
@@ -82,7 +334,7 @@
     "sku": "",
     "size": "",
     "price": {
-      "raw": "7",
+      "raw": "7.00",
       "pence": 700,
       "display": "£7",
       "onRequest": false
@@ -100,7 +352,7 @@
     "sku": "",
     "size": "",
     "price": {
-      "raw": "4",
+      "raw": "4.00",
       "pence": 400,
       "display": "£4",
       "onRequest": false
