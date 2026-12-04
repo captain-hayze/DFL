@@ -1395,3 +1395,6 @@ body.has-drawer-open { overflow: hidden; }
 
 .notfound { text-align: center; }
 .notfound .prose { margin-inline: auto; }
+
+/* Order Online header button (Flipdish) */
+.nav__order { padding: 0.55rem 1.1rem; font-size: 0.8rem; }
